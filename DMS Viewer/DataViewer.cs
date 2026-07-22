@@ -567,5 +567,13 @@ namespace DMS_Viewer
                 }
             }
         }
+
+        private void textBox1_KeyUp(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.Escape)
+            {
+                button1_Click(sender, e);
+            }
+        }
     }
 }
