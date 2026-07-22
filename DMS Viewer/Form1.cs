@@ -159,6 +159,11 @@ namespace DMS_Viewer
 
         private void DrawColumns()
         {
+            if (tableList.SelectedIndices.Count == 0)
+            {
+                tableList.Items[0].Selected = true;
+            }
+
             var value = tableList.SelectedItems[0].Tag as DMSTable;
             whereClause.Text = value.WhereClause;
             if (value == null)
@@ -331,18 +336,50 @@ namespace DMS_Viewer
         {
             if (dbConn != null)
             {
+                var selectedTables = tableList.SelectedItems.Cast<ListViewItem>().Select(i => (DMSTable)i.Tag).ToList();
+                var selectedIndices = tableList.SelectedIndices;
+                List<int> selectedIndexes = new List<int>();
+
+                for (var x = 0; x < selectedIndices.Count; x++)
+                {
+                    selectedIndexes.Add(selectedIndices[x]);
+                }
+
+                var tablesToRemove = new List<DMSTable>();
+                foreach (var selectedTable in selectedTables)
+                {
+                    List<DMSRecordFieldMetadata> keyFields = selectedTable.Metadata.FieldMetadata
+                                .Where(m => (int)m.UseEditMask % 2 == 1).ToList();
+                    if (keyFields.Count == 0)
+                    {
+                        MessageBox.Show(this, $"Table `{selectedTable.Name}` has no key fields, will not be able to compare with the database.", "No Key Fields",MessageBoxButtons.OK,MessageBoxIcon.Warning);
+                        tablesToRemove.Add(selectedTable);
+                        return;
+                    }
+                }
+
+                selectedTables.RemoveAll(tablesToRemove.Contains);
+                if (selectedTables.Count == 0) return;
                 /* create the compare dialog which runs the compare */
-                new DBCompareDialog(dbConn, dmsFile,
-                        tableList.SelectedItems.Cast<ListViewItem>().Select(i => (DMSTable) i.Tag).ToList())
+                new DBCompareDialog(dbConn, dmsFile, selectedTables)
                     .ShowDialog(this);
                 /* save off the saved index for the table */
 
-                var savedIndexes = tableList.SelectedIndices;
                 UpdateUI();
-                foreach (var x in savedIndexes.Cast<int>())
+
+                foreach (var x in selectedIndexes)
                 {
                     tableList.Items[x].Selected = true;
                 }
+
+                CombinedTableSet tableSet = new CombinedTableSet();
+                tableSet.Tables = selectedTables;
+
+                var viewer = new DataViewer(tableSet, ConnectedDBName);
+
+                viewer.ShowDialog(this);
+                DrawColumns();
+
             }
         }
 

@@ -115,7 +115,7 @@
             // 
             this.openToolStripMenuItem.Name = "openToolStripMenuItem";
             this.openToolStripMenuItem.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.O)));
-            this.openToolStripMenuItem.Size = new System.Drawing.Size(182, 22);
+            this.openToolStripMenuItem.Size = new System.Drawing.Size(183, 22);
             this.openToolStripMenuItem.Text = "Open";
             this.openToolStripMenuItem.Click += new System.EventHandler(this.openToolStripMenuItem_Click);
             // 
@@ -123,14 +123,14 @@
             // 
             this.saveAsToolStripMenuItem.Enabled = false;
             this.saveAsToolStripMenuItem.Name = "saveAsToolStripMenuItem";
-            this.saveAsToolStripMenuItem.Size = new System.Drawing.Size(182, 22);
+            this.saveAsToolStripMenuItem.Size = new System.Drawing.Size(183, 22);
             this.saveAsToolStripMenuItem.Text = "Save As...";
             this.saveAsToolStripMenuItem.Click += new System.EventHandler(this.saveAsToolStripMenuItem_Click);
             // 
             // compareToDATToolStripMenuItem
             // 
             this.compareToDATToolStripMenuItem.Name = "compareToDATToolStripMenuItem";
-            this.compareToDATToolStripMenuItem.Size = new System.Drawing.Size(182, 22);
+            this.compareToDATToolStripMenuItem.Size = new System.Drawing.Size(183, 22);
             this.compareToDATToolStripMenuItem.Text = "Compare DAT Files...";
             this.compareToDATToolStripMenuItem.Click += new System.EventHandler(this.CompareToDATToolStripMenuItem_Click);
             // 
@@ -138,7 +138,7 @@
             // 
             this.exitToolStripMenuItem.Name = "exitToolStripMenuItem";
             this.exitToolStripMenuItem.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.X)));
-            this.exitToolStripMenuItem.Size = new System.Drawing.Size(182, 22);
+            this.exitToolStripMenuItem.Size = new System.Drawing.Size(183, 22);
             this.exitToolStripMenuItem.Text = "Exit";
             this.exitToolStripMenuItem.Click += new System.EventHandler(this.exitToolStripMenuItem_Click);
             // 
@@ -150,35 +150,36 @@
             this.findAndReplaceToolStripMenuItem,
             this.queryToolStripMenuItem});
             this.toolsToolStripMenuItem.Name = "toolsToolStripMenuItem";
-            this.toolsToolStripMenuItem.Size = new System.Drawing.Size(46, 22);
+            this.toolsToolStripMenuItem.Size = new System.Drawing.Size(47, 22);
             this.toolsToolStripMenuItem.Text = "Tools";
             // 
             // generateSQLToolStripMenuItem
             // 
             this.generateSQLToolStripMenuItem.Enabled = false;
             this.generateSQLToolStripMenuItem.Name = "generateSQLToolStripMenuItem";
-            this.generateSQLToolStripMenuItem.Size = new System.Drawing.Size(164, 22);
+            this.generateSQLToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.generateSQLToolStripMenuItem.Text = "Generate SQL";
             this.generateSQLToolStripMenuItem.Click += new System.EventHandler(this.generateSQLToolStripMenuItem_Click);
             // 
             // rebuildScriptToolStripMenuItem
             // 
             this.rebuildScriptToolStripMenuItem.Name = "rebuildScriptToolStripMenuItem";
-            this.rebuildScriptToolStripMenuItem.Size = new System.Drawing.Size(164, 22);
+            this.rebuildScriptToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.rebuildScriptToolStripMenuItem.Text = "Rebuild Script";
             this.rebuildScriptToolStripMenuItem.Click += new System.EventHandler(this.rebuildScriptToolStripMenuItem_Click);
             // 
             // findAndReplaceToolStripMenuItem
             // 
             this.findAndReplaceToolStripMenuItem.Name = "findAndReplaceToolStripMenuItem";
-            this.findAndReplaceToolStripMenuItem.Size = new System.Drawing.Size(164, 22);
+            this.findAndReplaceToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.findAndReplaceToolStripMenuItem.Text = "Find and Replace";
             this.findAndReplaceToolStripMenuItem.Click += new System.EventHandler(this.findAndReplaceToolStripMenuItem_Click);
             // 
             // queryToolStripMenuItem
             // 
+            this.queryToolStripMenuItem.Enabled = false;
             this.queryToolStripMenuItem.Name = "queryToolStripMenuItem";
-            this.queryToolStripMenuItem.Size = new System.Drawing.Size(164, 22);
+            this.queryToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.queryToolStripMenuItem.Text = "Query...";
             this.queryToolStripMenuItem.Click += new System.EventHandler(this.queryToolStripMenuItem_Click);
             // 
@@ -194,14 +195,14 @@
             // connectToolStripMenuItem
             // 
             this.connectToolStripMenuItem.Name = "connectToolStripMenuItem";
-            this.connectToolStripMenuItem.Size = new System.Drawing.Size(133, 22);
+            this.connectToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.connectToolStripMenuItem.Text = "Connect...";
             this.connectToolStripMenuItem.Click += new System.EventHandler(this.ConnectToolStripMenuItem_Click);
             // 
             // disconnectToolStripMenuItem
             // 
             this.disconnectToolStripMenuItem.Name = "disconnectToolStripMenuItem";
-            this.disconnectToolStripMenuItem.Size = new System.Drawing.Size(133, 22);
+            this.disconnectToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.disconnectToolStripMenuItem.Text = "Disconnect";
             this.disconnectToolStripMenuItem.Visible = false;
             this.disconnectToolStripMenuItem.Click += new System.EventHandler(this.DisconnectToolStripMenuItem_Click);
@@ -221,7 +222,7 @@
             this.ignoreVersionToolStripMenuItem,
             this.ignoreDatesTimesToolStripMenuItem});
             this.compareToolStripMenuItem.Name = "compareToolStripMenuItem";
-            this.compareToolStripMenuItem.Size = new System.Drawing.Size(171, 22);
+            this.compareToolStripMenuItem.Size = new System.Drawing.Size(172, 22);
             this.compareToolStripMenuItem.Text = "Compares";
             // 
             // ignoreVersionToolStripMenuItem
@@ -230,7 +231,7 @@
             this.ignoreVersionToolStripMenuItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Text;
             this.ignoreVersionToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.ignoreVersionToolStripMenuItem.Name = "ignoreVersionToolStripMenuItem";
-            this.ignoreVersionToolStripMenuItem.Size = new System.Drawing.Size(176, 22);
+            this.ignoreVersionToolStripMenuItem.Size = new System.Drawing.Size(177, 22);
             this.ignoreVersionToolStripMenuItem.Text = "Ignore Version";
             this.ignoreVersionToolStripMenuItem.CheckedChanged += new System.EventHandler(this.IgnoreVersionToolStripMenuItem_CheckedChanged);
             // 
@@ -240,7 +241,7 @@
             this.ignoreDatesTimesToolStripMenuItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Text;
             this.ignoreDatesTimesToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.ignoreDatesTimesToolStripMenuItem.Name = "ignoreDatesTimesToolStripMenuItem";
-            this.ignoreDatesTimesToolStripMenuItem.Size = new System.Drawing.Size(176, 22);
+            this.ignoreDatesTimesToolStripMenuItem.Size = new System.Drawing.Size(177, 22);
             this.ignoreDatesTimesToolStripMenuItem.Text = "Ignore Dates/Times";
             this.ignoreDatesTimesToolStripMenuItem.CheckedChanged += new System.EventHandler(this.IgnoreDatesTimesToolStripMenuItem_CheckedChanged);
             // 
@@ -250,7 +251,7 @@
             this.hideEmptyTablesToolStripMenuItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Text;
             this.hideEmptyTablesToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.hideEmptyTablesToolStripMenuItem.Name = "hideEmptyTablesToolStripMenuItem";
-            this.hideEmptyTablesToolStripMenuItem.Size = new System.Drawing.Size(171, 22);
+            this.hideEmptyTablesToolStripMenuItem.Size = new System.Drawing.Size(172, 22);
             this.hideEmptyTablesToolStripMenuItem.Text = "Hide Empty Tables";
             this.hideEmptyTablesToolStripMenuItem.TextImageRelation = System.Windows.Forms.TextImageRelation.Overlay;
             this.hideEmptyTablesToolStripMenuItem.CheckedChanged += new System.EventHandler(this.hideEmptyTablesToolStripMenuItem_CheckedChanged);
@@ -271,28 +272,28 @@
             // 
             this.legendNew.BackColor = System.Drawing.Color.LawnGreen;
             this.legendNew.Name = "legendNew";
-            this.legendNew.Size = new System.Drawing.Size(180, 22);
+            this.legendNew.Size = new System.Drawing.Size(122, 22);
             this.legendNew.Text = "New";
             // 
             // legendChanged
             // 
             this.legendChanged.BackColor = System.Drawing.Color.Yellow;
             this.legendChanged.Name = "legendChanged";
-            this.legendChanged.Size = new System.Drawing.Size(180, 22);
+            this.legendChanged.Size = new System.Drawing.Size(122, 22);
             this.legendChanged.Text = "Changed";
             // 
             // LegendMissing
             // 
             this.LegendMissing.BackColor = System.Drawing.Color.LightCoral;
             this.LegendMissing.Name = "LegendMissing";
-            this.LegendMissing.Size = new System.Drawing.Size(180, 22);
+            this.LegendMissing.Size = new System.Drawing.Size(122, 22);
             this.LegendMissing.Text = "Missing";
             // 
             // legendSame
             // 
             this.legendSame.BackColor = System.Drawing.Color.White;
             this.legendSame.Name = "legendSame";
-            this.legendSame.Size = new System.Drawing.Size(180, 22);
+            this.legendSame.Size = new System.Drawing.Size(122, 22);
             this.legendSame.Text = "Same";
             // 
             // openFileDialog1
