@@ -45,7 +45,7 @@
             this.txtDBName.Location = new System.Drawing.Point(92, 32);
             this.txtDBName.Name = "txtDBName";
             this.txtDBName.Size = new System.Drawing.Size(135, 20);
-            this.txtDBName.TabIndex = 3;
+            this.txtDBName.TabIndex = 1;
             // 
             // label1
             // 
@@ -61,7 +61,7 @@
             this.txtDBUser.Location = new System.Drawing.Point(92, 84);
             this.txtDBUser.Name = "txtDBUser";
             this.txtDBUser.Size = new System.Drawing.Size(135, 20);
-            this.txtDBUser.TabIndex = 5;
+            this.txtDBUser.TabIndex = 3;
             // 
             // label2
             // 
@@ -78,7 +78,7 @@
             this.txtDBPass.Name = "txtDBPass";
             this.txtDBPass.PasswordChar = '*';
             this.txtDBPass.Size = new System.Drawing.Size(135, 20);
-            this.txtDBPass.TabIndex = 7;
+            this.txtDBPass.TabIndex = 4;
             // 
             // label3
             // 
@@ -94,7 +94,7 @@
             this.btnDBConnect.Location = new System.Drawing.Point(83, 147);
             this.btnDBConnect.Name = "btnDBConnect";
             this.btnDBConnect.Size = new System.Drawing.Size(90, 23);
-            this.btnDBConnect.TabIndex = 21;
+            this.btnDBConnect.TabIndex = 5;
             this.btnDBConnect.Text = "Connect";
             this.btnDBConnect.UseVisualStyleBackColor = true;
             this.btnDBConnect.Click += new System.EventHandler(this.btnDBConnect_Click);
@@ -113,17 +113,16 @@
             this.txtSchema.Location = new System.Drawing.Point(92, 58);
             this.txtSchema.Name = "txtSchema";
             this.txtSchema.Size = new System.Drawing.Size(135, 20);
-            this.txtSchema.TabIndex = 24;
+            this.txtSchema.TabIndex = 2;
             // 
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(6, 61);
+            this.label5.Location = new System.Drawing.Point(37, 58);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(80, 13);
+            this.label5.Size = new System.Drawing.Size(49, 13);
             this.label5.TabIndex = 23;
-            this.label5.Text = "Bootstrap User:";
-            this.label5.Click += new System.EventHandler(this.label5_Click);
+            this.label5.Text = "Schema:";
             // 
             // DBLogin
             // 

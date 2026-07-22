@@ -42,15 +42,11 @@ namespace DMS_Viewer
                 DBName = txtDBName.Text;
                 this.DialogResult = DialogResult.OK;
                 this.Hide();
-            }catch(Exception ex)
+            }
+            catch (Exception ex)
             {
                 MessageBox.Show("Failed to connect, please check your information and ensure TNS_ADMIN environment variable is set properly.");
             }
-        }
-
-        private void label5_Click(object sender, EventArgs e)
-        {
-
         }
     }
 }
