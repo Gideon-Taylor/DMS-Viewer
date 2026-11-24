@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <!-- DMSReader holds a whole .dat in memory; history exports need more than 32-bit allows. -->
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>latest</LangVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <GenerateBindingRedirectsOutputType>true</GenerateBindingRedirectsOutputType>
+    <RootNamespace>DMSToSQLite</RootNamespace>
+    <AssemblyName>DMSToSQLite</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Same versions DMSLib is built against (DMSLib/packages.config). -->
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="6.0.4" />
+    <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="2.0.6" />
+    <PackageReference Include="Microsoft.Bcl.HashCode" Version="1.1.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DMSLib\DMSLib\DMSLib.csproj" />
+  </ItemGroup>
+
+</Project>
